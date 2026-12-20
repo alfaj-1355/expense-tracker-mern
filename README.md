@@ -1,6 +1,6 @@
-# Spendly – Personal Expense Tracker (MERN)
+# PaisaTrack – Personal Expense Tracker (MERN)
 
-Spendly helps a person see where their money goes. Users sign up, log expenses
+PaisaTrack helps a person see where their money goes. Users sign up, log expenses
 (amount, category, date, note), filter and search them, and see a running total
 with a per-category breakdown.
 
@@ -106,13 +106,7 @@ checks, expense CRUD, filters, per-user data isolation, summary maths and 404s.
 
 ## Screenshots
 
-_Add screenshots here (login page, dashboard, edit flow, validation error)._
-
-```
 ![Dashboard](docs/dashboard.png)
-```
-
-Demo video: _add link_
 
 ## Testing & debugging notes
 
@@ -128,17 +122,16 @@ See [`docs/TESTING.md`](docs/TESTING.md) for the manual test checklist and bugs 
 
 ## AI development experience – Code0
 
-> ⚠️ Fill this section with **your own real experience**. Reviewers check that it
-> matches your commit history and that you can explain the code live.
-> Template (replace with what actually happened, 3–5 entries):
+1.Task
+Explain line by line how this middleware verifies a JWT and what req.user is used for later
 
-### 1. <Task, e.g. understanding the auth flow>
-- **Prompt / what I asked Code0:**
-- **How it helped:**
-- **What I verified myself:** (e.g. ran the request in Postman, read the code line by line, checked the DB)
-- **Outcome:**
+2.Task
+Login always returns 'Incorrect email or password' even with the right password. Here is the login function. Why?
 
-### 2. <Task>
-...
+3.Task
+Suggest edge-case tests for the expense list endpoint in expenseController.js, such as an invalid date, limit=9999, and page=0.
 
-(See [`docs/CODE0_LOG.md`](docs/CODE0_LOG.md) for the same template with suggested tasks.)
+4.Task
+Review this component for readability and bugs. Suggest improvements without changing behaviour."
+
+the screenshot of the code0 is uploaded at Docs
