@@ -75,7 +75,7 @@ with proper codes: 400 validation, 401 auth, 404 not found, 409 duplicate email.
 **Prerequisites:** Node.js 18+, and MongoDB running locally *or* a free MongoDB Atlas connection string.
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/alfaj-1355/expense-tracker-mern?utm_source=chatgpt.com
 cd spendly
 
 # 1. Backend
